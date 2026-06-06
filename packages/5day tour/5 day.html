@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>5 Day Tour Package | Briyon Travels</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Segoe UI", sans-serif;
+}
+body{
+  position:relative;
+  color:#333;
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:url("../bg.jpg") no-repeat center center;
+  background-size:cover;
+  z-index:-1;
+  filter:brightness(0.85);
+}
+
+/* ================= HERO ================= */
+.hero{
+  min-height:45vh;              /* reduced space */
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:35px 20px 15px;
+}
+
+.hero-box{
+  background:#ffffff;
+  padding:30px 40px;            /* reduced padding */
+  border-radius:16px;
+  text-align:center;
+  animation:fadeUp 1.2s ease;
+  box-shadow:0 18px 40px rgba(0,0,0,0.15);
+}
+
+.hero-box h1{
+  font-size:42px;
+  color:#ff8c00;
+}
+
+.hero-box p{
+  margin-top:10px;
+  font-size:17px;
+  color:#444;
+}
+
+/* ================= BUTTON AREA ================= */
+.hero-nav{
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  gap:40px;
+  padding:25px 8%;
+  margin-top:px;              /* reduced space */
+  animation:fadeUp 1.5s ease;
+}
+
+.hero-nav a{
+  flex:1;
+  text-align:center;
+  padding:22px 0;
+  font-size:35px;
+  font-weight:600;
+  text-decoration:none;
+  border-radius:40px;
+  transition:0.3s;
+}
+
+.btn-back{
+  background:#4b4b4b;
+  color:#fff;
+}
+
+.btn-back:hover{
+  background:#333;
+}
+
+.btn-next{
+  background:#ff9c00;
+  color:#000;
+}
+
+.btn-next:hover{
+  background:#ff8500;
+}
+
+/* ================= MAIN CONTENT ================= */
+.main-topic{
+  padding:60px 8%;
+}
+
+/* ================= ACCORDION ================= */
+.accordion{
+  background:#fff;
+  border-radius:14px;
+  margin-bottom:35px;
+  overflow:hidden;
+  box-shadow:0 15px 40px rgba(0,0,0,0.08);
+}
+
+.accordion summary{
+  padding:26px 30px;
+  font-size:26px;
+  font-weight:600;
+  cursor:pointer;
+  background:#f7f7f7;
+  list-style:none;
+}
+
+.accordion summary::marker{
+  display:none;
+}
+
+.accordion summary span{
+  color:#999;
+  margin-right:12px;
+}
+
+.accordion[open] summary{
+  background:#fff;
+  border-bottom:1px solid #eee;
+}
+
+/* ================= SUB SECTIONS ================= */
+.sub{
+  padding:60px 8%;
+}
+
+.sub.light{
+  background:#fafafa;
+}
+
+.sub-box{
+  display:flex;
+  align-items:center;
+  gap:50px;
+  animation:fadeUp 1.2s ease;
+}
+
+.sub-box.reverse{
+  flex-direction:row-reverse;
+}
+
+.sub-box img{
+  width:50%;
+  border-radius:14px;
+  transition:0.4s;
+}
+
+.sub-box img:hover{
+  transform:scale(1.05);
+}
+
+.text h3{
+  font-size:28px;
+  margin-bottom:12px;
+}
+
+.text p, .text ul{
+  font-size:16px;
+  line-height:1.8;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(50px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:900px){
+
+  .hero-box h1{
+    font-size:34px;
+  }
+
+  .hero-nav{
+    flex-direction:column;
+    gap:18px;
+    padding:20px 6%;
+  }
+
+  /*  MOBILE BUTTON SIZE INCREASE  */
+  .hero-nav a{
+    padding:22px 0;        /* taller buttons */
+    font-size:20px;        /* bigger text */
+    border-radius:50px;    /* smoother look */
+  }
+
+  .sub-box,
+  .sub-box.reverse{
+    flex-direction:column;
+  }
+
+  .sub-box img{
+    width:100%;
+  }
+
+  .accordion summary{
+    font-size:22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-box">
+    <h1>5 Day Tour Packages</h1>
+    <p>Perfect five Day Experience in Sri Lanka</p>
+  </div>
+</section>
+
+
+<!-- BUTTONS -->
+<div class="hero-nav">
+  <a href="../packages.html" class="btn-back">← Back</a>
+  <a href="5 day tour.html" class="btn-next">Continue →</a>
+</div>
+
+<section class="main-topic">
+
+<!-- TOPIC 1 -->
+  <details class="accordion">
+    <summary><span>01</span><B>SOUTH COAST & HILL COUNTRY EXPERIENCE(5days/4 nights)</B><br><h5>details</h5></summary>
+
+    <div class="sub">
+      <div class="sub-box">
+        <img src="bng.jpg">
+        <div class="text">
+          <h3>DAY 1-Bentota To Galle</h3>
+          <P>Start your journey with a relaxing Bentota River Boat Safari. Travel to historic Galle and explore the UNESCO-listed Galle Fort. 
+            Enjoy the coastal atmosphere of Unawatuna Beach and <B>stay overnight in Galle.</B></P>
+           </div>
+      </div>
+    </div>
+
+    <div class="sub light">
+      <div class="sub-box reverse">
+        <img src="ella.jpg">
+        <div class="text">
+          <h3>DAY 2-Galle To Ella</h3>
+          <p>Proceed to the scenic hill town of Ella. Visit the famous Nine Arches Bridge and hike Little Adam’s Peak for breathtaking views. <b>Overnight stay in Ella.</b></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub">
+      <div class="sub-box">
+        <img src="nuwara eliya.jpg">
+        <div class="text">
+          <h3>DAY 3-Ella To Nuwara Eliya</h3>
+         <p>Travel to Nuwara Eliya, known as “Little England.” Visit a tea factory, explore Gregory Lake, and enjoy the cool climate. <b>Overnight stay in Nuwara Eliya.</b>
+</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub light">
+      <div class="sub-box reverse">
+        <img src="kandy.jpg">
+        <div class="text">
+          <h3>DAY 4-Nuwara Eliya To Kandy</h3>
+          <p>Continue to Kandy. Visit the sacred Temple of the Sacred Tooth Relic and enjoy a traditional cultural dance performance.<b> Overnight stay in Kandy.</b></p>
+         </div>
+      </div>
+    </div>
+
+    <div class="sub">
+      <div class="sub-box">
+        <img src="pinnawala.jpg">
+        <div class="text">
+          <h3>DAY 5-Kandy To Pinnawala</h3>
+          <p>Optional visit to Pinnawala Elephant Orphanage before <b>returning to Bentota.</b></p>
+        </div>
+      </div>
+    </div>
+
+  </details>
+
+  <!-- TOPIC 2 -->
+  <details class="accordion">
+    <summary><span>02</span><b>WILDLIFE & ANCIENT HERITAGE (5days/4 nights)</b><br><h5>details</h5></summary>
+
+    <div class="sub">
+      <div class="sub-box">
+        <img src="yala.jpg">
+        <div class="text">
+          <h3>Day 1–Yala Safari Experience</h3>
+          <P>Travel to Yala and enjoy an exciting jeep safari at Yala National Park, home to leopards and elephants. <B>Overnight stay in Yala/Tissamaharama.</B>
+</P>
+          </div>
+      </div>
+    </div>
+
+    <div class="sub light">
+      <div class="sub-box reverse">
+        <img src="arugambe.jpg">
+        <div class="text">
+          <h3>Day 2–Arugam Bay Beach Escape</h3>
+          <p>Relax at the beautiful beaches of Arugam Bay, famous for surfing and coastal scenery.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub">
+      <div class="sub-box">
+        <img src="sigiriya.jpg">
+        <div class="text">
+          <h3>Day 3–Sigiriya Rock Fortress</h3>
+         <P>Climb the iconic Sigiriya Rock Fortress and enjoy a traditional village experience.<B> Overnight stay in Sigiriya.</B></P>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub light">
+      <div class="sub-box reverse">
+        <img src="polonnaruwa.jpg">
+        <div class="text">
+          <h3>Day 4–Polonnaruwa Ancient City</h3>
+          <P>Explore the ruins of Polonnaruwa and optional Minneriya Safari (seasonal wildlife gathering).</P>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub">
+      <div class="sub-box">
+        <img src="dabulla.jpg">
+        <div class="text">
+          <h3>Day 5–Dambulla & Return</h3>
+          <li>kandy dance</li>
+          <p>Visit the historic Dambulla Cave Temple before returning to Bentota.</p>
+        </div>
+      </div>
+    </div>
+  </details>
+
+  <!-- TOPIC 3 -->
+  <details class="accordion">
+    <summary><span>03</span><b>SOUTHERN LUXURY & WHALE WATCHING(5 days/4 nights)</b><br><h5>details</h5></summary>
+
+    <div class="sub">
+      <div class="sub-box">
+        <img src="mirissa.jpg">
+        <div class="text">
+          <h3>Day 1 – Mirissa Beach Stay</h3>
+          <p>Travel to Mirissa and relax by the beach. Visit Coconut Tree Hill for sunset views.</p>
+          </div>
+      </div>
+    </div>
+
+    <div class="sub light">
+      <div class="sub-box reverse">
+        <img src="whale.jpg">
+        <div class="text">
+          <h3>Day 2 – Whale Watching Tour</h3>
+          <p>Early morning whale watching excursion in Mirissa. Leisure evening by the beach.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub">
+      <div class="sub-box">
+        <img src="tangalla.jpg">
+        <div class="text">
+          <h3>Day 3 – Tangalle Coastal Retreat</h3>
+         <p>Continue to Tangalle for a peaceful beach experience and luxury stay.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub light">
+      <div class="sub-box reverse">
+        <img src="udawalawa.jpg">
+        <div class="text">
+          <h3>Day 4 – Udawalawa Safari</h3>
+         <p>Enjoy a wildlife safari at Udawalawa National Park, famous for elephant sightings.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub">
+      <div class="sub-box">
+        <img src="bentota2.jpg">
+        <div class="text">
+          <h3>Day 5 – Return to Bentota</h3>
+          <p>Return via the scenic southern coastal road.</p>
+        </div>
+      </div>
+    </div>
+  </details>
+
+  <!-- TOPIC 4 -->
+  <details class="accordion">
+   <summary><span>04</span><b>CULTURE & SCENIC TRAIN JOURNEY(5 days/4 nights)</b><br><h5>details</h5></summary>
+
+    <div class="sub">
+      <div class="sub-box">
+        <img src="maligawa dance.jpg">
+        <div class="text">
+          <h3>Day 1 – Kandy Cultural City</h3>
+          <p>Visit Kandy and explore the Temple of the Tooth Relic and Royal Botanical Garden.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub light">
+      <div class="sub-box reverse">
+        <img src="ella2.jpg">
+        <div class="text">
+          <h3>Day 2 – Scenic Train to Ella</h3>
+          <p>Experience one of the world’s most beautiful train journeys from Nanu Oya to Ella.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub">
+      <div class="sub-box">
+        <img src="ellatrain.jpg">
+        <div class="text">
+          <h3>Day 3 – Ella Adventure</h3>
+          <p>Visit Nine Arches Bridge and Ravana Falls. Enjoy short hikes and scenic viewpoints.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub light">
+      <div class="sub-box reverse">
+        <img src="horton.jpg">
+        <div class="text">
+          <h3>Day 4 – Horton Plains Nature Experience</h3>
+         <p>Explore Horton Plains National Park and hike to World’s End for stunning panoramic views.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub">
+      <div class="sub-box">
+        <img src="bentota2.jpg">
+        <div class="text">
+          <h3>Day 5 – Return to Bentota</h3>
+          <p>Relax and transfer back to Bentota for departure.</p>
+        </div>
+      </div>
+    </div>
+  </details>
+</section>
+<script>
+  const accordions = document.querySelectorAll(".accordion");
+
+  accordions.forEach((accordion) => {
+    accordion.addEventListener("toggle", function () {
+      if (this.open) {
+
+        // Close other accordions
+        accordions.forEach((item) => {
+          if (item !== this) {
+            item.removeAttribute("open");
+          }
+        });
+
+        // Scroll to top of opened accordion
+        setTimeout(() => {
+          this.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+          });
+        }, 200);
+
+      }
+    });
+  });
+</script>
+</body>
+</html>
